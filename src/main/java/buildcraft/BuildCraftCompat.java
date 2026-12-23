@@ -23,7 +23,6 @@ import buildcraft.compat.CompatModuleBundledRedstone;
 import buildcraft.compat.CompatModuleCarpentersBlocks;
 import buildcraft.compat.CompatModuleEnderIO;
 import buildcraft.compat.CompatModuleEnderStorage;
-import buildcraft.compat.CompatModuleFMP;
 import buildcraft.compat.CompatModuleFactorization;
 import buildcraft.compat.CompatModuleForbiddenMagic;
 import buildcraft.compat.CompatModuleForestry;
@@ -111,7 +110,6 @@ public class BuildCraftCompat extends BuildCraftMod {
         this.offerModule(new CompatModuleWitchery());
         this.offerModule(new CompatModuleAMT());
         this.offerModule(new CompatModuleAquaTweaks());
-        this.offerModule(new CompatModuleFMP());
         this.offerModule(new CompatModuleForestry());
         this.offerModule(new CompatModuleRailcraft());
         this.offerModule(new CompatModuleRedLogic());
